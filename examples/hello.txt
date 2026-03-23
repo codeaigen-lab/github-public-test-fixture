@@ -1,0 +1,1 @@
+This fixture repo exists so AI Workbench Java can verify real GitHub cloning behavior.
